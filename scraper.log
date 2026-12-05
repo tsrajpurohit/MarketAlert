@@ -36,3 +36,19 @@
 2026-12-05 09:24:09,710 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
 2026-12-05 09:24:09,768 - ERROR - Error fetching data from https://www.business-standard.com/markets/news: 403 Client Error: Forbidden for url: https://www.business-standard.com/markets/news
 2026-12-05 09:24:09,769 - INFO - Scraping process completed.
+2026-12-05 18:14:42,367 - INFO - Starting news scraping process...
+2026-12-05 18:15:04,901 - WARNING - Rate limit exceeded. Waiting before retrying...
+2026-12-05 18:16:11,839 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/moneycontrol_companies_rss_feed.json with 25 items.
+2026-12-05 18:16:11,839 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/moneycontrol_companies_rss_feed.json.
+2026-12-05 18:16:11,840 - INFO - JSON feed created/updated successfully: moneycontrol_companies_rss_feed.json
+2026-12-05 18:16:11,842 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/moneycontrol__companies_sent_ids.json
+2026-12-05 18:16:12,385 - ERROR - Error fetching data from https://www.business-standard.com/markets/capital-market-news: 403 Client Error: Forbidden for url: https://www.business-standard.com/markets/capital-market-news
+2026-12-05 18:16:12,408 - ERROR - Error fetching data from https://www.business-standard.com/markets/news: 403 Client Error: Forbidden for url: https://www.business-standard.com/markets/news
+2026-12-05 18:16:12,945 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-12-05 18:16:12,972 - ERROR - Error fetching data from https://www.business-standard.com/markets/mutual-fund: 403 Client Error: Forbidden for url: https://www.business-standard.com/markets/mutual-fund
+2026-12-05 18:16:16,876 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_rss_feed.json with 21 items.
+2026-12-05 18:16:16,876 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_rss_feed.json.
+2026-12-05 18:16:16,877 - INFO - JSON feed created/updated successfully: economictimes_stocks_rss_feed.json
+2026-12-05 18:16:16,891 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_sent_ids.json
+2026-12-05 18:16:16,915 - ERROR - Error fetching data from https://www.business-standard.com/topic/ipos: 403 Client Error: Forbidden for url: https://www.business-standard.com/topic/ipos
+2026-12-05 18:16:16,915 - INFO - Scraping process completed.
