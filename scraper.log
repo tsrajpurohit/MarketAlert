@@ -88,3 +88,11 @@
 2026-12-06 16:28:21,312 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_sent_ids.json
 2026-12-06 16:28:21,390 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
 2026-12-06 16:28:21,394 - INFO - Scraping process completed.
+2026-12-06 22:51:57,302 - INFO - Starting news scraping process...
+2026-12-06 22:51:57,417 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/companies/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/companies/
+2026-12-06 22:51:57,713 - ERROR - Error fetching data from https://www.business-standard.com/markets/mutual-fund: 403 Client Error: Forbidden for url: https://www.business-standard.com/markets/mutual-fund
+2026-12-06 22:51:58,545 - ERROR - Error fetching data from https://www.business-standard.com/markets/news: 403 Client Error: Forbidden for url: https://www.business-standard.com/markets/news
+2026-12-06 22:51:58,634 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/stocks/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/stocks/
+2026-12-06 22:51:58,967 - ERROR - Error fetching data from https://www.business-standard.com/topic/ipos: 403 Client Error: Forbidden for url: https://www.business-standard.com/topic/ipos
+2026-12-06 22:51:59,106 - ERROR - Error fetching data from https://www.business-standard.com/markets/capital-market-news: 403 Client Error: Forbidden for url: https://www.business-standard.com/markets/capital-market-news
+2026-12-06 22:51:59,107 - INFO - Scraping process completed.
