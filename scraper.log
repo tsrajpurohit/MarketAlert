@@ -180,3 +180,27 @@
 2026-12-10 03:32:37,079 - ERROR - Error fetching data from https://www.business-standard.com/markets/news: 403 Client Error: Forbidden for url: https://www.business-standard.com/markets/news
 2026-12-10 03:32:37,171 - ERROR - Error fetching data from https://www.business-standard.com/markets/mutual-fund: 403 Client Error: Forbidden for url: https://www.business-standard.com/markets/mutual-fund
 2026-12-10 03:32:37,172 - INFO - Scraping process completed.
+2026-12-10 18:48:42,692 - INFO - Starting news scraping process...
+2026-12-10 18:48:45,798 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_mutual_fund_rss_feed.json with 3 items.
+2026-12-10 18:48:45,798 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_mutual_fund_rss_feed.json.
+2026-12-10 18:48:45,799 - INFO - JSON feed created/updated successfully: businessstandard_mutual_fund_rss_feed.json
+2026-12-10 18:48:45,799 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_mutual_fund_sent_ids.json
+2026-12-10 18:48:45,964 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/stocks/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/stocks/
+2026-12-10 18:48:46,113 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/companies/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/companies/
+2026-12-10 18:49:08,104 - WARNING - Rate limit exceeded. Waiting before retrying...
+2026-12-10 18:50:09,494 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json with 20 items.
+2026-12-10 18:50:09,495 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json.
+2026-12-10 18:50:09,495 - INFO - JSON feed created/updated successfully: businessstandard_markets_news_rss_feed.json
+2026-12-10 18:50:09,497 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_sent_ids.json
+2026-12-10 18:50:28,878 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_rss_feed.json with 32 items.
+2026-12-10 18:50:28,878 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_rss_feed.json.
+2026-12-10 18:50:28,879 - INFO - JSON feed created/updated successfully: economictimes_stocks_rss_feed.json
+2026-12-10 18:50:28,891 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_sent_ids.json
+2026-12-10 18:50:31,325 - WARNING - Rate limit exceeded. Waiting before retrying...
+2026-12-10 18:51:40,389 - ERROR - Failed to send message to Telegram: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 18:51:46,941 - ERROR - Failed to send message to Telegram: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-10 18:51:47,489 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_rss_feed.json with 20 items.
+2026-12-10 18:51:47,493 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_rss_feed.json.
+2026-12-10 18:51:47,494 - INFO - JSON feed created/updated successfully: businessstandard_ipos_rss_feed.json
+2026-12-10 18:51:47,495 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_sent_ids.json
+2026-12-10 18:51:47,495 - INFO - Scraping process completed.
