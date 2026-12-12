@@ -247,3 +247,22 @@
 2026-12-12 02:41:47,770 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
 2026-12-12 02:41:48,448 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
 2026-12-12 02:41:48,455 - INFO - Scraping process completed.
+2026-12-12 17:20:39,148 - INFO - Starting news scraping process...
+2026-12-12 17:20:56,503 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_rss_feed.json with 19 items.
+2026-12-12 17:20:56,503 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_rss_feed.json.
+2026-12-12 17:20:56,503 - INFO - JSON feed created/updated successfully: economictimes_stocks_rss_feed.json
+2026-12-12 17:20:56,518 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_sent_ids.json
+2026-12-12 17:21:02,746 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/moneycontrol_companies_rss_feed.json with 4 items.
+2026-12-12 17:21:02,749 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/moneycontrol_companies_rss_feed.json.
+2026-12-12 17:21:02,749 - INFO - JSON feed created/updated successfully: moneycontrol_companies_rss_feed.json
+2026-12-12 17:21:02,752 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/moneycontrol__companies_sent_ids.json
+2026-12-12 17:21:04,601 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_rss_feed.json with 3 items.
+2026-12-12 17:21:04,601 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_rss_feed.json.
+2026-12-12 17:21:04,601 - INFO - JSON feed created/updated successfully: businessstandard_ipos_rss_feed.json
+2026-12-12 17:21:04,602 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_sent_ids.json
+2026-12-12 17:21:09,447 - WARNING - Rate limit exceeded. Waiting before retrying...
+2026-12-12 17:22:12,732 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/moneycontrol_rss_feed.json with 7 items.
+2026-12-12 17:22:12,732 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/moneycontrol_rss_feed.json.
+2026-12-12 17:22:12,733 - INFO - JSON feed created/updated successfully: moneycontrol_rss_feed.json
+2026-12-12 17:22:12,740 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/moneycontrol_sent_ids.json
+2026-12-12 17:22:17,013 - INFO - Scraping process completed.
