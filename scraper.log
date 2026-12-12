@@ -231,3 +231,19 @@
 2026-12-11 09:32:33,400 - INFO - JSON feed created/updated successfully: moneycontrol_rss_feed.json
 2026-12-11 09:32:33,407 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/moneycontrol_sent_ids.json
 2026-12-11 09:32:33,408 - INFO - Scraping process completed.
+2026-12-12 02:41:29,024 - INFO - Starting news scraping process...
+2026-12-12 02:41:34,542 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_rss_feed.json with 5 items.
+2026-12-12 02:41:34,542 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_rss_feed.json.
+2026-12-12 02:41:34,542 - INFO - JSON feed created/updated successfully: economictimes_stocks_rss_feed.json
+2026-12-12 02:41:34,559 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_sent_ids.json
+2026-12-12 02:41:39,140 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_rss_feed.json with 2 items.
+2026-12-12 02:41:39,140 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_rss_feed.json.
+2026-12-12 02:41:39,140 - INFO - JSON feed created/updated successfully: businessstandard_ipos_rss_feed.json
+2026-12-12 02:41:39,141 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_sent_ids.json
+2026-12-12 02:41:46,208 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json with 6 items.
+2026-12-12 02:41:46,208 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json.
+2026-12-12 02:41:46,208 - INFO - JSON feed created/updated successfully: businessstandard_markets_news_rss_feed.json
+2026-12-12 02:41:46,212 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_sent_ids.json
+2026-12-12 02:41:47,770 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-12-12 02:41:48,448 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-12-12 02:41:48,455 - INFO - Scraping process completed.
