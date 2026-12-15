@@ -319,3 +319,25 @@
 2026-12-14 10:06:32,381 - INFO - JSON feed created/updated successfully: businessstandard_ipos_rss_feed.json
 2026-12-14 10:06:32,382 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_sent_ids.json
 2026-12-14 10:06:32,382 - INFO - Scraping process completed.
+2026-12-15 07:32:43,236 - INFO - Starting news scraping process...
+2026-12-15 07:33:04,096 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_rss_feed.json with 16 items.
+2026-12-15 07:33:04,097 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_rss_feed.json.
+2026-12-15 07:33:04,097 - INFO - JSON feed created/updated successfully: economictimes_stocks_rss_feed.json
+2026-12-15 07:33:04,113 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/economictimes_stocks_sent_ids.json
+2026-12-15 07:33:08,941 - WARNING - Rate limit exceeded. Waiting before retrying...
+2026-12-15 07:34:09,584 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_rss_feed.json with 6 items.
+2026-12-15 07:34:09,584 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_rss_feed.json.
+2026-12-15 07:34:09,584 - INFO - JSON feed created/updated successfully: businessstandard_ipos_rss_feed.json
+2026-12-15 07:34:09,585 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_sent_ids.json
+2026-12-15 07:34:12,207 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_mutual_fund_rss_feed.json with 1 items.
+2026-12-15 07:34:12,208 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_mutual_fund_rss_feed.json.
+2026-12-15 07:34:12,208 - INFO - JSON feed created/updated successfully: businessstandard_mutual_fund_rss_feed.json
+2026-12-15 07:34:12,208 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_mutual_fund_sent_ids.json
+2026-12-15 07:34:30,905 - WARNING - Rate limit exceeded. Waiting before retrying...
+2026-12-15 07:35:31,715 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json with 20 items.
+2026-12-15 07:35:31,716 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json.
+2026-12-15 07:35:31,716 - INFO - JSON feed created/updated successfully: businessstandard_markets_news_rss_feed.json
+2026-12-15 07:35:31,719 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_sent_ids.json
+2026-12-15 07:35:34,297 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-12-15 07:35:34,951 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-12-15 07:35:35,567 - INFO - Scraping process completed.
