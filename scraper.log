@@ -396,3 +396,15 @@
 2026-12-17 02:21:05,374 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_sent_ids.json
 2026-12-17 02:21:06,146 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
 2026-12-17 02:21:09,550 - INFO - Scraping process completed.
+2026-12-17 08:37:07,748 - INFO - Starting news scraping process...
+2026-12-17 08:37:10,510 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-12-17 08:37:34,531 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json with 19 items.
+2026-12-17 08:37:34,531 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json.
+2026-12-17 08:37:34,532 - INFO - JSON feed created/updated successfully: businessstandard_markets_news_rss_feed.json
+2026-12-17 08:37:34,535 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_sent_ids.json
+2026-12-17 08:37:37,137 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_rss_feed.json with 3 items.
+2026-12-17 08:37:37,138 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_rss_feed.json.
+2026-12-17 08:37:37,138 - INFO - JSON feed created/updated successfully: businessstandard_ipos_rss_feed.json
+2026-12-17 08:37:37,139 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_sent_ids.json
+2026-12-17 08:37:38,134 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-12-17 08:37:38,139 - INFO - Scraping process completed.
