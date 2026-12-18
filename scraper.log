@@ -469,3 +469,15 @@
 2026-12-18 15:01:04,814 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_sent_ids.json
 2026-12-18 15:01:08,397 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
 2026-12-18 15:01:09,424 - INFO - Scraping process completed.
+2026-12-18 19:34:15,059 - INFO - Starting news scraping process...
+2026-12-18 19:34:15,236 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/companies/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/companies/
+2026-12-18 19:34:15,349 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/stocks/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/stocks/
+2026-12-18 19:34:17,054 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_rss_feed.json with 3 items.
+2026-12-18 19:34:17,054 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_rss_feed.json.
+2026-12-18 19:34:17,054 - INFO - JSON feed created/updated successfully: businessstandard_ipos_rss_feed.json
+2026-12-18 19:34:17,055 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_sent_ids.json
+2026-12-18 19:34:21,935 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json with 30 items.
+2026-12-18 19:34:21,935 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json.
+2026-12-18 19:34:21,935 - INFO - JSON feed created/updated successfully: businessstandard_markets_news_rss_feed.json
+2026-12-18 19:34:21,939 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_sent_ids.json
+2026-12-18 19:34:22,897 - INFO - Scraping process completed.
