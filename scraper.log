@@ -580,3 +580,21 @@
 2026-12-21 06:20:51,830 - INFO - JSON feed created/updated successfully: businessstandard_ipos_rss_feed.json
 2026-12-21 06:20:51,831 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_sent_ids.json
 2026-12-21 06:20:52,888 - INFO - Scraping process completed.
+2026-12-21 15:48:59,379 - INFO - Starting news scraping process...
+2026-12-21 15:49:03,228 - ERROR - Failed to send message to Telegram: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-21 15:49:04,383 - ERROR - Failed to send message to Telegram: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-21 15:49:24,945 - WARNING - Rate limit exceeded. Waiting before retrying...
+2026-12-21 15:50:27,305 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/moneycontrol_rss_feed.json with 25 items.
+2026-12-21 15:50:27,305 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/moneycontrol_rss_feed.json.
+2026-12-21 15:50:27,305 - INFO - JSON feed created/updated successfully: moneycontrol_rss_feed.json
+2026-12-21 15:50:27,312 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/moneycontrol_sent_ids.json
+2026-12-21 15:50:49,357 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json with 30 items.
+2026-12-21 15:50:49,357 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json.
+2026-12-21 15:50:49,357 - INFO - JSON feed created/updated successfully: businessstandard_markets_news_rss_feed.json
+2026-12-21 15:50:49,360 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_sent_ids.json
+2026-12-21 15:50:52,224 - WARNING - Rate limit exceeded. Waiting before retrying...
+2026-12-21 15:52:00,486 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/moneycontrol_companies_rss_feed.json with 11 items.
+2026-12-21 15:52:00,487 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/moneycontrol_companies_rss_feed.json.
+2026-12-21 15:52:00,487 - INFO - JSON feed created/updated successfully: moneycontrol_companies_rss_feed.json
+2026-12-21 15:52:00,489 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/moneycontrol__companies_sent_ids.json
+2026-12-21 15:52:04,882 - INFO - Scraping process completed.
