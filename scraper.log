@@ -631,3 +631,19 @@
 2026-12-22 10:42:48,535 - INFO - JSON feed created/updated successfully: businessstandard_ipos_rss_feed.json
 2026-12-22 10:42:48,536 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_sent_ids.json
 2026-12-22 10:42:48,536 - INFO - Scraping process completed.
+2026-12-22 17:40:57,186 - INFO - Starting news scraping process...
+2026-12-22 17:40:58,544 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-12-22 17:40:59,806 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-12-22 17:41:08,285 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json with 30 items.
+2026-12-22 17:41:08,286 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json.
+2026-12-22 17:41:08,286 - INFO - JSON feed created/updated successfully: businessstandard_markets_news_rss_feed.json
+2026-12-22 17:41:08,289 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_sent_ids.json
+2026-12-22 17:41:09,576 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/economictimes_earnings_rss_feed.json with 1 items.
+2026-12-22 17:41:09,576 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/economictimes_earnings_rss_feed.json.
+2026-12-22 17:41:09,602 - INFO - JSON feed created/updated successfully: economictimes_earnings_rss_feed.json
+2026-12-22 17:41:09,604 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/economictimes_earnings_sent_ids.json
+2026-12-22 17:41:10,626 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_rss_feed.json with 6 items.
+2026-12-22 17:41:10,626 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_rss_feed.json.
+2026-12-22 17:41:10,688 - INFO - JSON feed created/updated successfully: businessstandard_ipos_rss_feed.json
+2026-12-22 17:41:10,689 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_sent_ids.json
+2026-12-22 17:41:10,689 - INFO - Scraping process completed.
