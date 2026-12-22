@@ -647,3 +647,7 @@
 2026-12-22 17:41:10,688 - INFO - JSON feed created/updated successfully: businessstandard_ipos_rss_feed.json
 2026-12-22 17:41:10,689 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_ipos_sent_ids.json
 2026-12-22 17:41:10,689 - INFO - Scraping process completed.
+2026-12-22 22:27:18,389 - INFO - Starting news scraping process...
+2026-12-22 22:27:18,471 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/companies/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/companies/
+2026-12-22 22:27:21,770 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/stocks/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/stocks/
+2026-12-22 22:27:22,595 - INFO - Scraping process completed.
