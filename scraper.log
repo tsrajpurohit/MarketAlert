@@ -698,3 +698,12 @@
 2026-12-23 21:28:04,071 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/companies/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/companies/
 2026-12-23 21:28:08,093 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
 2026-12-23 21:28:08,100 - INFO - Scraping process completed.
+2026-12-24 01:41:11,662 - INFO - Starting news scraping process...
+2026-12-24 01:41:14,049 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-12-24 01:41:34,555 - WARNING - Rate limit exceeded. Waiting before retrying...
+2026-12-24 01:42:36,571 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/moneycontrol_rss_feed.json with 25 items.
+2026-12-24 01:42:36,572 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/moneycontrol_rss_feed.json.
+2026-12-24 01:42:36,572 - INFO - JSON feed created/updated successfully: moneycontrol_rss_feed.json
+2026-12-24 01:42:36,580 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/moneycontrol_sent_ids.json
+2026-12-24 01:42:37,811 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-12-24 01:42:38,109 - INFO - Scraping process completed.
