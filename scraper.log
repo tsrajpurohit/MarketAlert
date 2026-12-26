@@ -803,3 +803,8 @@
 2026-12-26 16:33:55,387 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
 2026-12-26 16:33:56,295 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
 2026-12-26 16:34:01,644 - INFO - Scraping process completed.
+2026-12-26 20:20:20,405 - INFO - Starting news scraping process...
+2026-12-26 20:20:24,047 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-12-26 20:20:24,331 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/stocks/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/stocks/
+2026-12-26 20:20:24,746 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/companies/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/companies/
+2026-12-26 20:20:24,747 - INFO - Scraping process completed.
