@@ -786,3 +786,16 @@
 2026-12-26 03:26:34,753 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
 2026-12-26 03:26:38,998 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
 2026-12-26 03:26:39,003 - INFO - Scraping process completed.
+2026-12-26 10:27:38,340 - INFO - Starting news scraping process...
+2026-12-26 10:27:39,241 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-12-26 10:28:07,528 - WARNING - Rate limit exceeded. Waiting before retrying...
+2026-12-26 10:29:11,021 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/moneycontrol_rss_feed.json with 25 items.
+2026-12-26 10:29:11,021 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/moneycontrol_rss_feed.json.
+2026-12-26 10:29:11,022 - INFO - JSON feed created/updated successfully: moneycontrol_rss_feed.json
+2026-12-26 10:29:11,028 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/moneycontrol_sent_ids.json
+2026-12-26 10:29:33,199 - WARNING - Rate limit exceeded. Waiting before retrying...
+2026-12-26 10:30:41,359 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/moneycontrol_companies_rss_feed.json with 24 items.
+2026-12-26 10:30:41,359 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/moneycontrol_companies_rss_feed.json.
+2026-12-26 10:30:41,359 - INFO - JSON feed created/updated successfully: moneycontrol_companies_rss_feed.json
+2026-12-26 10:30:41,362 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/moneycontrol__companies_sent_ids.json
+2026-12-26 10:30:41,362 - INFO - Scraping process completed.
