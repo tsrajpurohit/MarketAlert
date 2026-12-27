@@ -831,3 +831,12 @@
 2026-12-27 16:34:56,196 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
 2026-12-27 16:34:57,337 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
 2026-12-27 16:35:00,284 - INFO - Scraping process completed.
+2026-12-27 20:57:38,246 - INFO - Starting news scraping process...
+2026-12-27 20:57:39,293 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/companies/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/companies/
+2026-12-27 20:57:40,059 - INFO - Creating/Updating JSON feed: /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json with 3 items.
+2026-12-27 20:57:40,060 - INFO - JSON feed successfully written to /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_rss_feed.json.
+2026-12-27 20:57:40,060 - INFO - JSON feed created/updated successfully: businessstandard_markets_news_rss_feed.json
+2026-12-27 20:57:40,063 - INFO - Sent alerts updated in /home/runner/work/MarketAlert/MarketAlert/businessstandard_markets_news_sent_ids.json
+2026-12-27 20:57:40,244 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/stocks/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/stocks/
+2026-12-27 20:58:40,662 - ERROR - Error fetching data from https://www.business-standard.com/markets/capital-market-news: 504 Server Error: Gateway Time-out for url: https://www.business-standard.com/markets/capital-market-news
+2026-12-27 20:58:40,664 - INFO - Scraping process completed.
