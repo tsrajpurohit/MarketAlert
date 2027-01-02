@@ -1016,3 +1016,12 @@
 2027-01-01 20:26:37,710 - ERROR - Error fetching data from https://www.business-standard.com/markets/capital-market-news: 403 Client Error: Forbidden for url: https://www.business-standard.com/markets/capital-market-news
 2027-01-01 20:26:38,190 - ERROR - Error fetching data from https://www.business-standard.com/topic/ipos: 403 Client Error: Forbidden for url: https://www.business-standard.com/topic/ipos
 2027-01-01 20:26:38,191 - INFO - Scraping process completed.
+2027-01-02 01:25:32,486 - INFO - Starting news scraping process...
+2027-01-02 01:25:34,909 - WARNING - Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2027-01-02 01:25:35,577 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/stocks/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/stocks/
+2027-01-02 01:25:35,802 - ERROR - Error fetching data from https://www.business-standard.com/topic/ipos: 403 Client Error: Forbidden for url: https://www.business-standard.com/topic/ipos
+2027-01-02 01:25:35,849 - ERROR - Error fetching data from https://www.moneycontrol.com/news/business/companies/: 403 Client Error: Forbidden for url: https://www.moneycontrol.com/news/business/companies/
+2027-01-02 01:25:35,887 - ERROR - Error fetching data from https://www.business-standard.com/markets/capital-market-news: 403 Client Error: Forbidden for url: https://www.business-standard.com/markets/capital-market-news
+2027-01-02 01:25:35,932 - ERROR - Error fetching data from https://www.business-standard.com/markets/mutual-fund: 403 Client Error: Forbidden for url: https://www.business-standard.com/markets/mutual-fund
+2027-01-02 01:25:35,981 - ERROR - Error fetching data from https://www.business-standard.com/markets/news: 403 Client Error: Forbidden for url: https://www.business-standard.com/markets/news
+2027-01-02 01:25:35,982 - INFO - Scraping process completed.
